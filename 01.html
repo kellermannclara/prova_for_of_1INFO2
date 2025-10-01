@@ -6,4 +6,22 @@ Peça para o usuário adicionar uma nova nota. Depois, usando for...of, conte qu
 Exiba o número total de alunos aprovados.
     */
 
+    let notas = [8.5, 3.7, 6.9, 7.0, 5.2];
+
+    const nova = Number(prompt("Informe a nova nota"));
+    notas.push(nova)
+    let aprovado = [];
+    let tchau = [];
+    
+    for (let nota of notas) {
+        if (nota >= 6.0) {
+            aprovado.push(nota)
+        } else {
+            tchau.push(nota)
+        }
+    }
+
+    alert(`A quantidade de alunos aprovados foi ${aprovado.length}`);
+
+
 </script>
